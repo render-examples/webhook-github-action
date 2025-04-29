@@ -1,0 +1,3 @@
+python-telegram-bot==20.3
+replicate==0.16.4
+aiohttp
